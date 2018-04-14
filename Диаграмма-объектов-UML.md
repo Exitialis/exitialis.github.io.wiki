@@ -23,3 +23,48 @@
 * "#"	Защищённый (Protected)
 * "/"	Производный (Derived) (может быть совмещён с другими)
 * "~"	Пакет (Package)
+
+# Модуль 2
+
+***
+
+## JSON
+
+```json
+
+{
+    "request": {
+      "credentials": {
+        "username": "test",
+        "password": "12345"
+      },  
+    },
+    "response": {
+      "message": "Login success",
+      "token": "Fkb2M9HuI0PJpyxbdWwe4N0jnjSicgYX"
+    }
+}
+
+```
+
+## Test
+
+```javascript
+let jsonStr = `{
+  "request": {
+    "credentials": {
+      "username": "test",
+      "password": "12345"
+    },  
+  },
+  "response": {
+    "message": "Login success",
+    "token": "Fkb2M9HuI0PJpyxbdWwe4N0jnjSicgYX"
+  }
+}`
+
+let obj = JSON.parse(jsonStr);
+console.log(obj.credentials.username);
+console.log(obj.response.message);
+console.log(obj.response.token);
+```
